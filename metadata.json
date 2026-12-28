@@ -1,5 +1,7 @@
 {
-  "name": "Vocal Sculptor V2",
-  "description": "The Photoshop for Lyrics. A precision phonetic editing suite for AI music generation (Suno, Udio) that allows granular control over accents, stress, and timing.",
+  "name": "VoScalp v3",
+  "description": "100% offline Phonetic Prosody, Meter Scansion & Vocal Prompting Workbench with real English G2P (ARPAbet/IPA), rhyme/assonance/alliteration detection, BPM beat-grid density warnings, and Suno/Udio/TTS export.",
+  "version": "3.0.0",
+  "license": "MIT",
   "requestFramePermissions": []
 }
