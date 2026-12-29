@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="VoScalp v3 Phonetic Prosody, Meter Scansion and Vocal Prompting Workbench banner">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="55%" stop-color="#0f1729"/>
+      <stop offset="100%" stop-color="#131c2e"/>
+    </linearGradient>
+    <radialGradient id="glowAmber" cx="72%" cy="38%" r="36%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan" cx="24%" cy="72%" r="34%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="stressCurve" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="42%" stop-color="#f59e0b"/>
+      <stop offset="76%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <linearGradient id="areaFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#090d16" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="wordmark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="70%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.9" opacity="0.65"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="360" rx="18" fill="url(#bgGrad)"/>
+  <rect width="1200" height="360" rx="18" fill="url(#grid)"/>
+  <rect width="1200" height="360" rx="18" fill="url(#glowAmber)"/>
+  <rect width="1200" height="360" rx="18" fill="url(#glowCyan)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="17" fill="none" stroke="#26344d" stroke-width="2"/>
+
+  <!-- Left panel: Title & telemetry badges -->
+  <g transform="translate(64, 72)">
+    <rect x="0" y="0" width="234" height="28" rx="14" fill="#132238" stroke="#264066" stroke-width="1"/>
+    <circle cx="15" cy="14" r="4" fill="#34d399"/>
+    <text x="27" y="18.5" fill="#93c5fd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.8">100% OFFLINE • ZERO API KEY</text>
+
+    <text x="0" y="96" fill="url(#wordmark)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="68" font-weight="800" letter-spacing="-2">VoScalp</text>
+    <rect x="282" y="54" width="54" height="26" rx="6" fill="#291d0c" stroke="#f59e0b" stroke-width="1.2"/>
+    <text x="309" y="71.5" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="700">v3.0</text>
+
+    <text x="2" y="128" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" letter-spacing="0.6">/ˈvoʊ.skælp/  •  V OW1 · S K AE1 L P</text>
+
+    <text x="2" y="166" fill="#cbd5e1" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="19" font-weight="400">Phonetic Prosody, Meter Scansion &amp; Vocal Prompting Workbench</text>
+
+    <!-- Feature pills -->
+    <g transform="translate(0, 198)" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">
+      <rect x="0" y="0" width="114" height="26" rx="5" fill="#101a2d" stroke="#334155"/>
+      <text x="57" y="17" text-anchor="middle" fill="#e2e8f0">ARPAbet ↔ IPA</text>
+
+      <rect x="124" y="0" width="116" height="26" rx="5" fill="#101a2d" stroke="#334155"/>
+      <text x="182" y="17" text-anchor="middle" fill="#fbbf24">Rhyme &amp; Meter</text>
+
+      <rect x="250" y="0" width="116" height="26" rx="5" fill="#101a2d" stroke="#334155"/>
+      <text x="308" y="17" text-anchor="middle" fill="#38bdf8">BPM Beat-Grid</text>
+
+      <rect x="376" y="0" width="128" height="26" rx="5" fill="#101a2d" stroke="#334155"/>
+      <text x="440" y="17" text-anchor="middle" fill="#fb7185">Suno / Udio / LRC</text>
+    </g>
+  </g>
+
+  <!-- Right panel: Interactive-style Scansion Scope -->
+  <g transform="translate(650, 46)">
+    <rect x="0" y="0" width="486" height="268" rx="14" fill="#0b1120" stroke="#25344f" stroke-width="1.5"/>
+
+    <!-- Scope top bar -->
+    <line x1="0" y1="36" x2="486" y2="36" stroke="#1e2a40" stroke-width="1"/>
+    <circle cx="20" cy="18" r="4" fill="#fb7185"/>
+    <circle cx="34" cy="18" r="4" fill="#f59e0b"/>
+    <circle cx="48" cy="18" r="4" fill="#34d399"/>
+    <text x="68" y="22" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="0.6">STRESS-ARC SCOPE  •  108 BPM  •  4/4</text>
+    <rect x="380" y="9" width="90" height="18" rx="4" fill="#112b22" stroke="#10b981" stroke-width="0.9"/>
+    <text x="425" y="21.5" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">IN POCKET</text>
+
+    <!-- Beat grid columns -->
+    <g stroke="#1b263b" stroke-width="1" stroke-dasharray="3 4">
+      <line x1="60" y1="48" x2="60" y2="196"/>
+      <line x1="166" y1="48" x2="166" y2="196"/>
+      <line x1="272" y1="48" x2="272" y2="196"/>
+      <line x1="378" y1="48" x2="378" y2="196"/>
+    </g>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" fill="#475569">
+      <text x="60" y="59" text-anchor="middle">BEAT 1</text>
+      <text x="166" y="59" text-anchor="middle">BEAT 2</text>
+      <text x="272" y="59" text-anchor="middle">BEAT 3</text>
+      <text x="378" y="59" text-anchor="middle">BEAT 4</text>
+    </g>
+
+    <!-- Baseline -->
+    <line x1="24" y1="168" x2="462" y2="168" stroke="#24324c" stroke-width="1"/>
+
+    <!-- Stress contour fill + curve (iambic tetrameter wave) -->
+    <path d="M 38 162 C 62 162, 68 86, 94 86 C 120 86, 128 160, 152 160 C 176 160, 184 94, 210 94 C 236 94, 244 162, 268 162 C 292 162, 300 76, 326 76 C 352 76, 360 156, 384 156 C 408 156, 418 90, 444 90 L 444 168 L 38 168 Z" fill="url(#areaFill)"/>
+    <path d="M 38 162 C 62 162, 68 86, 94 86 C 120 86, 128 160, 152 160 C 176 160, 184 94, 210 94 C 236 94, 244 162, 268 162 C 292 162, 300 76, 326 76 C 352 76, 360 156, 384 156 C 408 156, 418 90, 444 90" fill="none" stroke="url(#stressCurve)" stroke-width="3.2" stroke-linecap="round"/>
+
+    <!-- Syllable stress markers -->
+    <g>
+      <circle cx="38" cy="162" r="4" fill="#38bdf8"/>
+      <circle cx="94" cy="86" r="6" fill="#f59e0b" stroke="#0b1120" stroke-width="2"/>
+      <circle cx="152" cy="160" r="4" fill="#38bdf8"/>
+      <circle cx="210" cy="94" r="6" fill="#f59e0b" stroke="#0b1120" stroke-width="2"/>
+      <circle cx="268" cy="162" r="4" fill="#38bdf8"/>
+      <circle cx="326" cy="76" r="6.5" fill="#fb7185" stroke="#0b1120" stroke-width="2"/>
+      <circle cx="384" cy="156" r="4" fill="#38bdf8"/>
+      <circle cx="444" cy="90" r="6" fill="#34d399" stroke="#0b1120" stroke-width="2"/>
+    </g>
+
+    <!-- Scansion ticks (˘ /) and sample tokens -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" text-anchor="middle">
+      <text x="38" y="187" fill="#64748b" font-size="11">˘</text>
+      <text x="94" y="187" fill="#fbbf24" font-size="11" font-weight="700">/</text>
+      <text x="152" y="187" fill="#64748b" font-size="11">˘</text>
+      <text x="210" y="187" fill="#fbbf24" font-size="11" font-weight="700">/</text>
+      <text x="268" y="187" fill="#64748b" font-size="11">˘</text>
+      <text x="326" y="187" fill="#fb7185" font-size="11" font-weight="700">/</text>
+      <text x="384" y="187" fill="#64748b" font-size="11">˘</text>
+      <text x="444" y="187" fill="#34d399" font-size="11" font-weight="700">/</text>
+
+      <text x="38" y="206" fill="#94a3b8" font-size="11">the</text>
+      <text x="94" y="206" fill="#f8fafc" font-size="11" font-weight="700">cit-</text>
+      <text x="152" y="206" fill="#94a3b8" font-size="11">-y</text>
+      <text x="210" y="206" fill="#f8fafc" font-size="11" font-weight="700">glows</text>
+      <text x="268" y="206" fill="#94a3b8" font-size="11">be-</text>
+      <text x="326" y="206" fill="#f8fafc" font-size="11" font-weight="700">neath</text>
+      <text x="384" y="206" fill="#94a3b8" font-size="11">the</text>
+      <text x="444" y="206" fill="#f8fafc" font-size="11" font-weight="700">sky</text>
+    </g>
+
+    <!-- Bottom telemetry strip -->
+    <line x1="0" y1="224" x2="486" y2="224" stroke="#1e2a40" stroke-width="1"/>
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5">
+      <text x="22" y="250" fill="#94a3b8">METER</text>
+      <text x="68" y="250" fill="#fbbf24" font-weight="700">IAMBIC TETRAMETER</text>
+      <text x="234" y="250" fill="#94a3b8">RHYME</text>
+      <text x="278" y="250" fill="#fb7185" font-weight="700">A-B-A-B</text>
+      <text x="358" y="250" fill="#94a3b8">MELISMA</text>
+      <text x="418" y="250" fill="#34d399" font-weight="700">84/100</text>
+    </g>
+  </g>
+</svg>
